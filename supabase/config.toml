@@ -1,0 +1,7 @@
+project_id = "akradi-posters"
+
+[auth]
+enable_signup = false
+
+[functions.storefront]
+verify_jwt = false

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Administration — Akradi Posters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="admin.css">
+  <script type="module" src="admin.js"></script>
+</head>
+<body>
+  <header class="admin-header">
+    <button class="admin-menu secondary" id="admin-menu" type="button" aria-controls="admin-nav" aria-expanded="false" hidden>Menu</button>
+    <a class="admin-logo" href="../"><img src="../logo.webp" alt="Akradi Posters"></a>
+    <div class="admin-header-actions"><a href="../" aria-label="Voir la boutique"><span class="shop-link-prefix">Voir la </span>Boutique <span aria-hidden="true">↗</span></a><button class="secondary" id="logout" hidden>Déconnexion</button></div>
+  </header>
+  <main class="admin-main">
+    <p class="notice" id="status" role="status" hidden></p>
+    <form id="login" class="admin-card" hidden>
+      <h1>Administration</h1>
+      <h2>Connexion</h2>
+      <label>Adresse e-mail <input name="email" type="email" autocomplete="username" required></label>
+      <label>Mot de passe <input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="primary">Se connecter</button>
+    </form>
+    <div id="workspace" hidden>
+      <nav class="admin-tabs" id="admin-nav" aria-label="Administration">
+        <button data-tab="dashboard">Vue d’ensemble</button><button data-tab="orders">Commandes</button>
+        <button data-tab="products">Produits</button><button data-tab="promotions">Promotions</button>
+        <button data-tab="settings">Paramètres</button>
+      </nav>
+      <div class="admin-content">
+        <header class="admin-page-heading"><p>Administration</p><h1 id="page-title" tabindex="-1">Vue d’ensemble</h1></header>
+        <section id="panel" aria-labelledby="page-title"></section>
+      </div>
+    </div>
+  </main>
+  <dialog id="admin-order-dialog" class="drawer admin-order-drawer" aria-labelledby="admin-order-title">
+    <div class="drawer-inner">
+      <header class="drawer-heading">
+        <h2 id="admin-order-title" tabindex="-1">Commande</h2>
+        <button id="close-admin-order" type="button" class="close" aria-label="Fermer la commande">×</button>
+      </header>
+      <p id="admin-order-feedback" role="status" hidden></p>
+      <div id="admin-order-detail"></div>
+    </div>
+  </dialog>
+</body>
+</html>
