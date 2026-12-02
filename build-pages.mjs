@@ -8,7 +8,7 @@ const root = dirname(fileURLToPath(import.meta.url));
 const output = join(root, 'dist');
 const pagesLimit = 25 * 1024 * 1024;
 const frontend = [
-  'index.html', 'styles.css', 'script.js', 'api.js', 'catalog.js', 'config.js', 'customize.js', 'logo.webp',
+  'index.html', 'styles.css', 'script.js', 'api.js', 'catalog.js', 'config.js', 'customize.js', 'logo.webp', 'poster-personnalise.webp',
   'admin/index.html', 'admin/admin.css', 'admin/admin.js', 'admin/money.js'
 ];
 const images = categories.flatMap(({ id, count }) =>

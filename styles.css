@@ -98,7 +98,7 @@ textarea { resize: vertical; }
 .personalization { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; overflow: hidden; border-radius: 17px; background: var(--surface); }
 .personalization > div:last-child { display: grid; gap: 12px; padding: clamp(20px, 5vw, 60px); }
 .personal-image { background: #e7e4dd; }
-.personal-image img { max-height: 315px; object-fit: contain; mix-blend-mode: multiply; }
+.personal-image img { max-height: 315px; object-fit: contain; }
 .eyebrow { color: var(--muted); font-weight: 800; font-size: .72rem; text-transform: uppercase; letter-spacing: .09em; }
 footer { margin-top: clamp(42px, 6vw, 80px); padding: 36px 0 20px; background: #232321; color: var(--white); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 26px; }
