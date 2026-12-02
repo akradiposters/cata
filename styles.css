@@ -57,11 +57,8 @@ img { display: block; width: 100%; }
 .hero-details { display: grid; }
 .hero-details strong { color: var(--ink); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.hero-art { position: relative; isolation: isolate; overflow: hidden; background: #e3e0d8; min-height: 280px; }
-.hero-art img { position: absolute; width: 49%; max-height: 89%; object-fit: contain; mix-blend-mode: multiply; }
-.hero-art img:nth-child(1) { width: 58%; top: 7%; left: 3%; z-index: 1; transform: rotate(-7deg); }
-.hero-art img:nth-child(2) { width: 42%; height: 56%; top: 0; right: 4%; transform: rotate(8deg); }
-.hero-art img:nth-child(3) { width: 34%; height: 47%; bottom: 0; right: 6%; z-index: 2; transform: rotate(-4deg); }
+.hero-art { position: relative; background: #e3e0d8; min-height: 280px; }
+.hero-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .benefits { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 17px 0; margin: 0; list-style: none; border-bottom: 1px solid var(--line); }
 .benefits li { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: .82rem; font-weight: 700; }
 .section { margin-top: clamp(36px, 5vw, 72px); }
@@ -98,7 +95,7 @@ textarea { resize: vertical; }
 .personalization { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; overflow: hidden; border-radius: 17px; background: var(--surface); }
 .personalization > div:last-child { display: grid; gap: 12px; padding: clamp(20px, 5vw, 60px); }
 .personal-image { background: #e7e4dd; }
-.personal-image img { max-height: 315px; object-fit: contain; }
+.personal-image img { max-height: 315px; object-fit: contain; mix-blend-mode: multiply; }
 .eyebrow { color: var(--muted); font-weight: 800; font-size: .72rem; text-transform: uppercase; letter-spacing: .09em; }
 footer { margin-top: clamp(42px, 6vw, 80px); padding: 36px 0 20px; background: #232321; color: var(--white); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 26px; }
@@ -248,7 +245,7 @@ summary { cursor: pointer; font-weight: 800; padding: 13px 0; }
   .hero { grid-template-columns: 1fr; margin-top: 12px; border-radius: 13px; min-height: auto; }
   .hero-copy { gap: 11px; padding: 19px; }
   .hero p, .personalization p:not(.eyebrow) { font-size: .86rem; }
-  .hero-art { min-height: 0; height: clamp(172px, 55vw, 300px); }
+  .hero-art { min-height: 0; aspect-ratio: 1; }
   .benefits { grid-template-columns: repeat(2, 1fr); gap: 9px; padding: 12px 0; }
   .benefits li { justify-content: start; gap: 5px; font-size: .73rem; }
   .benefits .icon { width: 19px; }
